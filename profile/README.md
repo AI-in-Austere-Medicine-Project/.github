@@ -4,13 +4,17 @@ Open-source clinical decision support for clinicians working without reliable po
 
 > **Research prototype.** Not validated for clinical use. Not for patient care. Simulated scenarios only. Enter no patient information (PHI).
 
+### Try it
+
+**[cdss.arcanekg.com](https://cdss.arcanekg.com)**: every system, with a link to try each.
+
 ### Projects
 
-**EdgeCDSS**: clinical decision support for austere care. Version 6 is in beta: signed cards for life threats, guideline passages from JTS and Army SMOG shown from their source page, and every dose handed to Pocket. No language model writes the answer in this beta.
-[Try the v6 beta](https://v6.arcanekg.com) · [v6.0-beta.1 notes](https://github.com/AI-in-Austere-Medicine-Project/pi-cloud-cdss/releases/tag/v6.0-beta.1) · [pi-cloud-cdss](https://github.com/AI-in-Austere-Medicine-Project/pi-cloud-cdss)
+**EdgeCDSS v6** (research beta): a decision support partner for a clinician managing a patient. Life threats go to clinician-signed cards, guideline passages are shown from their source page, and every dose is handed to Pocket.
+[Try the v6 beta](https://v6.arcanekg.com) · [Release notes](https://github.com/AI-in-Austere-Medicine-Project/pi-cloud-cdss/releases) · [Roadmap](https://github.com/AI-in-Austere-Medicine-Project/pi-cloud-cdss/blob/main/docs/ROADMAP.md) · [Code](https://github.com/AI-in-Austere-Medicine-Project/pi-cloud-cdss)
 
-**EdgeCDSS Pocket**: a wearable voice dose assistant. It reads back what it heard, then speaks the dose. Fixed vocabulary, signed doses only, no language model.
-[Try it in your browser](https://cdss.arcanekg.com/pocket) · [edgecdss-pocket](https://github.com/AI-in-Austere-Medicine-Project/edgecdss-pocket)
+**EdgeCDSS Pocket** (released): a voice dose assistant small enough to wear. It reads back what it heard, then gives the dose from a clinician-signed list. No language model.
+[Try Pocket](https://cdss.arcanekg.com/pocket) · [Release notes](https://github.com/AI-in-Austere-Medicine-Project/edgecdss-pocket/releases) · [Code](https://github.com/AI-in-Austere-Medicine-Project/edgecdss-pocket)
 
 ### Follow along
 
